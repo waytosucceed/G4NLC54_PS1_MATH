@@ -1,0 +1,162 @@
+{
+  "heading": "Comparing & Ordering Capacities",
+  "topics": [
+    {
+      "heading": "Comparing & Ordering Capacities",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which is greater?",
+    "options": [
+      { "text": "999 mL" },
+      { "text": "900 mL" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Which is greater?<br><img width='45%' src='./assests/images/1.png'>",
+    "options": [
+      { "text": "300 mL" },
+      { "text": "0.3 L" },
+      { "text": "Both are same" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Which is greater?<br><img width='45%' src='./assests/images/2.png'>",
+    "options": [
+      { "text": "15 L" },
+      { "text": "14 L" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which is greater?<br><img width='45%' src='./assests/images/3.png'>",
+    "options": [
+      { "text": "5 L" },
+      { "text": "3000 mL" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which is smaller?",
+    "options": [
+      { "text": "850 mL" },
+      { "text": "0.6 L" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which is smaller?<br><img width='45%' src='./assests/images/4.png'>",
+    "options": [
+      { "text": "800 mL" },
+      { "text": "0.2 L" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Which is smaller?<br><img width='45%' src='./assests/images/5.png'>",
+    "options": [
+      { "text": "1.5 L" },
+      { "text": "4.5 L" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Which is smaller?<br><img width='45%' src='./assests/images/6.png'>",
+    "options": [
+      { "text": "150 mL" },
+      { "text": "200 mL" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Arrange in ascending order.<br><img width='45%' src='./assests/images/7.png'>",
+    "options": [
+      { "text": "10000 L < 5000 L < 20000 L" },
+      { "text": "10000 L < 20000 L < 5000 L" },
+      { "text": "5000 L < 10000 L < 20000 L" },
+      { "text": "20000 L < 5000 L < 10000 L" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Arrange in ascending order. <br><img width='45%' src='./assests/images/8.png'>",
+    "options": [
+      { "text": "2500 mL < 2 L < 1 L" },
+      { "text": "2500 mL < 1 L < 2 L" },
+      { "text": "2 L < 2500 mL < 1 L" },
+      { "text": "1 L < 2 L < 2500 mL" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "Arrange in ascending order.<br><img width='45%' src='./assests/images/9.png'>",
+    "options": [
+      { "text": "2000 mL < 3 L < 600 mL" },
+      { "text": "3 L < 2000 mL < 600 mL" },
+      { "text": "600 mL < 2000 mL < 3 L" },
+      { "text": "3 L < 600 mL < 2000 mL" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Arrange in descending order.<br><img width='45%' src='./assests/images/10.png'>",
+    "options": [
+      { "text": "300 mL > 600 mL > 900 mL" },
+      { "text": "300 mL > 900 mL > 600 mL" },
+      { "text": "900 mL > 600 mL > 300 mL" },
+      { "text": "900 mL > 300 mL > 600 mL" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Arrange in descending order.<br><img width='45%' src='./assests/images/11.png'>",
+    "options": [
+      { "text": "1600 mL > 1100 mL > 1.5 L" },
+      { "text": "1.5 L > 1100 mL > 1600 mL" },
+      { "text": "1.5 L > 1600 mL > 1100 mL" },
+      { "text": "1600 mL > 1.5 L > 1100 mL" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "Arrange in descending order.<br><img width='45%' src='./assests/images/12.png'>",
+    "options": [
+      { "text": "900 mL > 700 mL > 1200 mL" },
+      { "text": "500 mL > 900 mL > 1200 mL" },
+      { "text": "1200 mL > 900 mL > 500 mL" },
+      { "text": "1200 mL > 500 mL > 900 mL" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "1500 mL ___ 0.5 L",
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      
+    }
+  ]
+}
